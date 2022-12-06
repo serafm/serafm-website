@@ -387,7 +387,7 @@
 
           <div class="col-lg-8 mt-5 mt-lg-0">
 
-            <form method="post" role="form" class="php-email-form" action="">
+            <form method="post" role="form" class="sendEmail php-email-form">
               <div class="row">
                 <div class="col-md-6 form-group">
                   <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
@@ -407,7 +407,7 @@
 
             <script>
               $(document).ready(function() {
-                $('.php-email-form').on('submit',function(){
+                $('.sendEmail').on('submit',function(){
 
                   // Add text 'loading...' right after clicking on the submit button.
                   $('.output_message').text('Loading...');
