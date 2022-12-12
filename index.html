@@ -23,8 +23,13 @@
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
+
+  <!-- JavaScript File -->
+  <script type="text/javascript" src="assets/js/copy.js"></script>
+
 </head>
 
 <body>
@@ -39,9 +44,9 @@
       <ul>
         <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i><span>Home</span></a></li>
         <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i><span>About</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i><span>Resume</span></a></li>
+        <li><a href="#resume" class="nav-link scrollto"><i class="bi bi-file-earmark-code"></i></i><span>Resume</span></a></li>
         <li><a href="#skills" class="nav-link scrollto"><i class="bi bi-patch-check"></i><span>Skills</span></a></li>
-        <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i><span>Projects</span></a></li>
+        <li><a href="#services" class="nav-link scrollto"><i class="bi bi-braces"></i></i><span>Projects</span></a></li>
         <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i><span>Contact</span></a></li>
       </ul>
     </nav><!-- .nav-menu -->
@@ -75,9 +80,12 @@
             <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
           </div>
           <div class="col-lg-8 pt-4 pt-lg-0 content">
-            <h3>Undergraduate Student</h3>
+            <h3>Serafeim Themistokleous</h3>
             <p class="fst-italic">
-              To seek and maintain full-time position that offers professional challenges utilizing interpersonal skills, excellent time management and problem-solving skills.
+              I am an undergraduate student at University of Ioannina studing Computer Science & Engineering. 
+              I'm enthusiastic about data science. 
+              I am looking forward to seek and maintain full-time position that offers professional challenges 
+              utilizing interpersonal skills, excellent time management and problem-solving skills.
             </p>
             <div class="row">
               <div class="col-lg-6">
@@ -371,22 +379,22 @@
           <h2>Contact</h2>
         </div>
 
-        <div class="row mt-1 justify-content-sm-center">
+        <div class="row mt-1">
 
           <div class="col-lg-4">
             <div class="info">
               <div class="address">
-                <a href="https://goo.gl/maps/wGJKiDwucAwKJW5L9" target="_blank" rel="noopener">
-                  <i class="bi bi-geo-alt"></i>
-                  <h4>Location</h4>
-                  <p>Ioannina, Greece</p>
-                </a>
+                <i class="bi bi-envelope" onclick="copyOnClipboard()"></i>
+                <h4>Email</h4>
+                <p id="emailText">serafm@protonmail.com</p>
               </div>
 
               <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email</h4>
-                <p>serafm@protonmail.com</p>
+                <a href="https://t.me/serafm" target="_blank" rel="noopener">
+                  <i class="bi bi-send"></i>
+                  <h4>Telegram</h4>
+                  <p>@serafm</p>
+                </a>
               </div>
             </div>
           </div>
@@ -394,18 +402,38 @@
           <div class="col-lg-4">
             <div class="info">
               <div class="address">
-                <a href="https://t.me/serafm" target="_blank" rel="noopener">
-                  <i class="bi bi-send"></i>
-                  <h4>Telegram</h4>
+                <a href="https://www.instagram.com/sera.fm/" target="_blank" rel="noopener">
+                  <i class="bi bi-instagram"></i>
+                  <h4>Instagram</h4>
+                  <p>@sera.fm</p>
+                </a>
+              </div>
+
+              <div class="email">
+                <a href="https://discord.com/users/540982843871068190" target="_blank" rel="noopener">
+                  <i class="bi bi-discord"></i>
+                  <h4>Discord</h4>
+                  <p>serafm#4785</p>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="info">
+              <div class="address">
+                <a href="https://www.linkedin.com/in/serafm/" target="_blank" rel="noopener">
+                  <i class="bx bxl-linkedin"></i>
+                  <h4>LinkedIn</h4>
                   <p>@serafm</p>
                 </a>
               </div>
 
               <div class="email">
-                <a href="https://www.instagram.com/sera.fm/" target="_blank" rel="noopener">
-                  <i class="bi bi-instagram"></i>
-                  <h4>Instagram</h4>
-                  <p>@sera.fm</p>
+                <a href="https://github.com/serafm" target="_blank" rel="noopener">
+                  <i class="bx bxl-github"></i>
+                  <h4>GitHub</h4>
+                  <p>serafm</p>
                 </a>
               </div>
             </div>
@@ -424,10 +452,10 @@
       <h3>Serafeim Themistokleous</h3>
       <div class="social-links">
         <a href="https://www.linkedin.com/in/serafm/" target="_blank" rel="noopener" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://github.com/SeraFM" target="_blank" rel="noopener" class="github"><i class="bx bxl-github"></i></a>
+        <a href="https://github.com/serafm" target="_blank" rel="noopener" class="github"><i class="bx bxl-github"></i></a>
       </div>
       <div class="copyright">
-        &copy; Copyright <strong><span>serafm</span></strong>. All Rights Reserved
+        &copy; Pasteright <strong><span>serafm</span></strong>. All Rights Reserved
       </div>
     </div>
   </footer><!-- End Footer -->
