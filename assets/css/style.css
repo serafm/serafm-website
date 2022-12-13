@@ -1066,22 +1066,18 @@ section {
 }
 
 .contact .info .email,
-.contact .info .phone {
+.contact .info .telegram,
+.contact .info .linkedin,
+.contact .info .address {
   margin-top: 40px;
 }
 
 .contact .info .email:hover i,
-.contact .info .address:hover i,
-.contact .info .phone:hover i {
+.contact .info .telegram:hover i,
+.contact .info .linkedin:hover i,
+.contact .info .address:hover i {
   background: #0563bb;
   color: #fff;
-}
-
-.contact .info .email,
-.contact .info .telegram,
-.contact .info .linkedin,
-.contact .info .address {
-  margin-top: 30px;
 }
 
 @-webkit-keyframes animate-loading {
