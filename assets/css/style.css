@@ -424,6 +424,12 @@ section {
   padding: 0;
 }
 
+.profile-align {
+  width: 320px;
+  height: 300px;
+  margin: 10px 0px 30px 95px
+}
+
 .about .content ul li {
   margin-bottom: 20px;
   display: flex;
