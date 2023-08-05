@@ -425,9 +425,16 @@ section {
 }
 
 .profile-align {
-  width: 300px;
-  height: 300px;
+  width: 200px;
+  height: 200px;
 }
+
+.about-text-style{
+  font-size: 18px;
+  text-align: justify;
+  width: 90%;
+}
+
 
 .about .content ul li {
   margin-bottom: 20px;
