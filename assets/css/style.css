@@ -417,6 +417,7 @@ section {
   font-weight: 700;
   font-size: 26px;
   color: #45505b;
+  margin-left: 10px;
 }
 
 .about .content ul {
@@ -425,14 +426,17 @@ section {
 }
 
 .profile-align {
-  width: 200px;
-  height: 200px;
+  border-radius: 50%;
+  width: 245px;
+  height: 250px;
+  margin-left: 60px;
 }
 
 .about-text-style{
   font-size: 18px;
   text-align: justify;
   width: 90%;
+  margin-left: 10px;
 }
 
 
