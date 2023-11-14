@@ -9,7 +9,7 @@
 # General
 --------------------------------------------------------------*/
 body {
-  font-family: "Open Sans", sans-serif;
+  font-family: "Ubuntu", sans-serif;
   color: #272829;
   background-color: #d3d3d3;
 }
@@ -30,7 +30,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Raleway", sans-serif;
+  font-family: "Ubuntu", sans-serif;
 }
 
 /*--------------------------------------------------------------
@@ -115,6 +115,22 @@ h6 {
   }
 }
 
+.container #welcomeText {
+  display: inline-block;
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+.blink {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
 /*--------------------------------------------------------------
 # Disable aos animation delay on mobile devices
 --------------------------------------------------------------*/
@@ -141,8 +157,7 @@ h6 {
 @media (max-width: 991px) {
   #header {
     width: 300px;
-    background: #fff;
-    border-right: 1px solid #e6e9ec;
+    background: rgba(211, 211, 211, 0.76);
     left: -300px;
   }
 }
@@ -185,7 +200,7 @@ h6 {
   transition: 0.3s;
   font-size: 15px;
   border-radius: 50px;
-  background: #d3d3d3;
+  background: #bdbdbd;
   height: 56px;
   width: 100%;
   overflow: hidden;
@@ -319,7 +334,7 @@ h6 {
   color: #45505b;
   margin: 15px 0 0 0;
   font-size: 26px;
-  font-family: "Poppins", sans-serif;
+  font-family: "Ubuntu", sans-serif;
 }
 
 #hero p span {
@@ -496,7 +511,7 @@ section {
 .facts .count-box p {
   padding: 0;
   margin: 0;
-  font-family: "Raleway", sans-serif;
+  font-family: "Ubuntu", sans-serif;
   font-size: 14px;
 }
 
@@ -522,8 +537,12 @@ section {
   text-transform: uppercase;
   display: inline;
   font-weight: 600;
-  font-family: "Poppins", sans-serif;
+  font-family: "Ubuntu", sans-serif;
   color: #45505b;
+}
+
+.skill-icon {
+  font-size: 35px;
 }
 
 .skills .progress .skill .val {
@@ -555,7 +574,7 @@ section {
 
 .resume .resume-item {
   padding: 0 0 20px 20px;
-  margin-top: -2px;
+  margin-top: 1px;
   border-left: 2px solid #0563bb;
   position: relative;
 }
@@ -565,18 +584,21 @@ section {
   font-size: 18px;
   font-weight: 600;
   text-transform: uppercase;
-  font-family: "Poppins", sans-serif;
+  font-family: "Ubuntu", sans-serif;
   color: #0563bb;
-  margin-bottom: 10px;
+  margin-bottom: 15px;
+  margin-top: 10px;
 }
 
 .resume .resume-item h5 {
   font-size: 16px;
-  background: #d3d3d3;
   padding: 5px 15px;
   display: inline-block;
   font-weight: 600;
   margin-bottom: 10px;
+  margin-top: 10px;
+  background: rgba(226, 227, 227, 0.76);
+  border-radius: 24px;
 }
 
 .resume .resume-item ul {
@@ -611,7 +633,7 @@ section {
 }
 
 .portfolio #portfolio-flters {
-  padding: 0;
+  padding: 0px;
   margin: 0 auto 25px auto;
   list-style: none;
   text-align: center;
@@ -831,6 +853,7 @@ section {
 .services .icon-box {
   text-align: center;
   padding: 70px 20px 80px 20px;
+  border-radius: 10px;
   transition: all ease-in-out 0.3s;
   background: rgba(152, 152, 152, 0.32);
   box-shadow: 15px 15px 90px 15px rgba(110, 123, 131, 0.05);
@@ -1046,7 +1069,6 @@ section {
 --------------------------------------------------------------*/
 .contact .info {
   width: 100%;
-  background: #d3d3d3;
 }
 
 .contact .info i {
@@ -1117,7 +1139,7 @@ section {
 # Footer
 --------------------------------------------------------------*/
 #footer {
-  background: #f7f8f9;
+  background: #e3e3e3;
   color: #45505b;
   font-size: 14px;
   text-align: center;
@@ -1128,7 +1150,7 @@ section {
   font-size: 36px;
   font-weight: 700;
   position: relative;
-  font-family: "Poppins", sans-serif;
+  font-family: "Ubuntu", sans-serif;
   padding: 0;
   margin: 0 0 15px 0;
 }
