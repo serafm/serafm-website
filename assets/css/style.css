@@ -574,7 +574,7 @@ section {
 
 .resume .resume-item {
   padding: 0 0 20px 20px;
-  margin-top: 1px;
+  margin-top: -10px;
   border-left: 2px solid #0563bb;
   position: relative;
 }
@@ -851,6 +851,8 @@ section {
 # Services
 --------------------------------------------------------------*/
 .services .icon-box {
+  width: auto;
+  height: auto;
   text-align: center;
   padding: 70px 20px 80px 20px;
   border-radius: 10px;
@@ -1101,6 +1103,8 @@ section {
 }
 
 .contact .info .email,
+.contact .info .shutterstock,
+.contact .info .github,
 .contact .info .telegram,
 .contact .info .linkedin,
 .contact .info .address {
@@ -1108,6 +1112,8 @@ section {
 }
 
 .contact .info .email:hover i,
+.contact .info .github:hover i,
+.contact .info .shutterstock:hover i,
 .contact .info .telegram:hover i,
 .contact .info .linkedin:hover i,
 .contact .info .address:hover i {
