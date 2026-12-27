@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" role="img" aria-label="Document nearest-neighbor graph">
+  <defs>
+    <linearGradient id="nn-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c850c0"/>
+      <stop offset="1" stop-color="#ff6b88"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="180" fill="url(#nn-bg)"/>
+  <circle cx="60" cy="20" r="80" fill="#fff" opacity="0.08"/>
+  <g stroke="#fff" stroke-opacity="0.55" stroke-width="2">
+    <path d="M200 90 108 52"/>
+    <path d="M200 90 300 48"/>
+    <path d="M200 90 96 132"/>
+    <path d="M200 90 306 134"/>
+    <path d="M200 90 200 36"/>
+  </g>
+  <g fill="#fff" fill-opacity="0.9">
+    <rect x="82" y="36" width="52" height="34" rx="6"/>
+    <rect x="274" y="30" width="52" height="34" rx="6"/>
+    <rect x="70" y="116" width="52" height="34" rx="6"/>
+    <rect x="280" y="118" width="52" height="34" rx="6"/>
+    <rect x="174" y="18" width="52" height="34" rx="6"/>
+  </g>
+  <g fill="#c850c0" opacity="0.55">
+    <rect x="90" y="46" width="36" height="4" rx="2"/>
+    <rect x="90" y="55" width="26" height="4" rx="2"/>
+    <rect x="282" y="40" width="36" height="4" rx="2"/>
+    <rect x="282" y="49" width="26" height="4" rx="2"/>
+    <rect x="78" y="126" width="36" height="4" rx="2"/>
+    <rect x="78" y="135" width="26" height="4" rx="2"/>
+    <rect x="288" y="128" width="36" height="4" rx="2"/>
+    <rect x="288" y="137" width="26" height="4" rx="2"/>
+    <rect x="182" y="28" width="36" height="4" rx="2"/>
+    <rect x="182" y="37" width="26" height="4" rx="2"/>
+  </g>
+  <circle cx="200" cy="90" r="26" fill="#fff"/>
+  <circle cx="200" cy="90" r="10" fill="#c850c0"/>
+</svg>

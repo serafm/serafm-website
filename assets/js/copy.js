@@ -63,7 +63,9 @@
       return;
     }
 
-    feedback.textContent = success ? 'Copied to clipboard!' : 'Copy is not available on this browser';
+    const copiedText = (window.SiteI18n && window.SiteI18n.t('contact.copied')) || 'Copied to clipboard!';
+    const unavailableText = (window.SiteI18n && window.SiteI18n.t('contact.copyUnavailable')) || 'Copy is not available on this browser';
+    feedback.textContent = success ? copiedText : unavailableText;
     feedback.classList.add('is-visible');
     setTimeout(() => {
       feedback.classList.remove('is-visible');

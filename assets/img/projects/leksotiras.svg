@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" role="img" aria-label="Responsive website mockup">
+  <defs>
+    <linearGradient id="lek-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0563bb"/>
+      <stop offset="1" stop-color="#1e88ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="180" fill="url(#lek-bg)"/>
+  <circle cx="350" cy="20" r="70" fill="#fff" opacity="0.08"/>
+  <rect x="86" y="26" width="228" height="128" rx="12" fill="#fff"/>
+  <rect x="86" y="26" width="228" height="24" rx="12" fill="#e8f1fb"/>
+  <circle cx="102" cy="38" r="4" fill="#0563bb" opacity="0.5"/>
+  <circle cx="116" cy="38" r="4" fill="#0563bb" opacity="0.35"/>
+  <circle cx="130" cy="38" r="4" fill="#0563bb" opacity="0.2"/>
+  <rect x="102" y="64" width="92" height="12" rx="6" fill="#0563bb"/>
+  <rect x="102" y="84" width="132" height="7" rx="3.5" fill="#c7d8ea"/>
+  <rect x="102" y="97" width="110" height="7" rx="3.5" fill="#dbe7f3"/>
+  <rect x="102" y="114" width="56" height="18" rx="9" fill="#0563bb"/>
+  <rect x="242" y="64" width="56" height="68" rx="8" fill="#e8f1fb"/>
+  <path d="M270 80l14 24h-28z" fill="#0563bb" opacity="0.55"/>
+  <rect x="102" y="142" width="56" height="4" rx="2" fill="#dbe7f3"/>
+  <rect x="170" y="142" width="56" height="4" rx="2" fill="#dbe7f3"/>
+  <rect x="238" y="142" width="56" height="4" rx="2" fill="#dbe7f3"/>
+</svg>
